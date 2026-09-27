@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace Scraper\ScraperPrestashop\Tests\Api;
 
 use PHPUnit\Framework\TestCase;
-use Scraper\Scraper\Attribute\Scraper;
+use Scraper\Scraper\Attribute\Method;
+use Scraper\Scraper\Attribute\Scheme;
+use Scraper\Scraper\Dto\ScraperConfig;
 use Scraper\ScraperPrestashop\Api\PrestashopGetApi;
 use Scraper\ScraperPrestashop\Request\PrestashopGetRequest;
 use Symfony\Contracts\HttpClient\ResponseInterface;
@@ -48,7 +50,7 @@ abstract class AbstractPrestashopApiTestCase extends TestCase
         $scraperRequest->method('getResource')->willReturn($resource);
         $scraperRequest->method('getId')->willReturn($id);
 
-        $scraper = new Scraper();
+        $scraper = new ScraperConfig(Method::GET, Scheme::HTTPS, 'prestashop.test', '/api/' . $resource);
 
         $responseInterface = $this->createStub(ResponseInterface::class);
         $responseInterface
