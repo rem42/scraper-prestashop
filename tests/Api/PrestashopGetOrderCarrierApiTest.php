@@ -17,9 +17,9 @@ class PrestashopGetOrderCarrierApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderCarrier $result */
         $result = $this->executeGetApi(
             'order_carriers',
-            1,
             200,
-            'order_carrier.json'
+            'order_carrier.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopOrderCarrier::class, $result);
@@ -35,7 +35,6 @@ class PrestashopGetOrderCarrierApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderCarriers $result */
         $result = $this->executeGetApi(
             'order_carriers',
-            null,
             200,
             'order_carriers.json'
         );

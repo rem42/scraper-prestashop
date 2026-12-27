@@ -18,9 +18,9 @@ class PrestashopGetProductOptionValueApiTest extends AbstractPrestashopApiTestCa
         /** @var PrestashopProductOptionValue $result */
         $result = $this->executeGetApi(
             'product_option_values',
-            1,
             200,
-            'product_option_value.json'
+            'product_option_value.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopProductOptionValue::class, $result);
@@ -36,9 +36,9 @@ class PrestashopGetProductOptionValueApiTest extends AbstractPrestashopApiTestCa
         /** @var PrestashopProductOptionValue $result */
         $result = $this->executeGetApi(
             'product_option_values',
-            1,
             200,
-            'product_option_value_multilang.json'
+            'product_option_value_multilang.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopProductOptionValue::class, $result);
@@ -54,7 +54,6 @@ class PrestashopGetProductOptionValueApiTest extends AbstractPrestashopApiTestCa
         /** @var PrestashopProductOptionValues $result */
         $result = $this->executeGetApi(
             'product_option_values',
-            null,
             200,
             'product_option_values.json'
         );

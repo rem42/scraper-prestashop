@@ -17,9 +17,9 @@ class PrestashopGetOrderInvoiceApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderInvoice $result */
         $result = $this->executeGetApi(
             'order_invoices',
-            1,
             200,
-            'order_invoice.json'
+            'order_invoice.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopOrderInvoice::class, $result);
@@ -35,7 +35,6 @@ class PrestashopGetOrderInvoiceApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderInvoices $result */
         $result = $this->executeGetApi(
             'order_invoices',
-            null,
             200,
             'order_invoices.json'
         );

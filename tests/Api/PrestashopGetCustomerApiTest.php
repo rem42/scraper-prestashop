@@ -20,9 +20,9 @@ class PrestashopGetCustomerApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCombination $result */
         $result = $this->executeGetApi(
             'combinations',
-            1,
             200,
-            'combination.json'
+            'combination.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopCombination::class, $result);
@@ -45,7 +45,6 @@ class PrestashopGetCustomerApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCombinations $result */
         $result = $this->executeGetApi(
             'combinations',
-            null,
             200,
             'combinations.json'
         );

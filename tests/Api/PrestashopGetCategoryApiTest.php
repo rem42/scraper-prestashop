@@ -18,9 +18,9 @@ class PrestashopGetCategoryApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCategory $result */
         $result = $this->executeGetApi(
             'categories',
-            1,
             200,
-            'category.json'
+            'category.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopCategory::class, $result);
@@ -52,9 +52,9 @@ class PrestashopGetCategoryApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCategory $result */
         $result = $this->executeGetApi(
             'categories',
-            1,
             200,
-            'category_multilang.json'
+            'category_multilang.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopCategory::class, $result);
@@ -86,7 +86,6 @@ class PrestashopGetCategoryApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCategories $result */
         $result = $this->executeGetApi(
             'categories',
-            null,
             200,
             'categories.json'
         );

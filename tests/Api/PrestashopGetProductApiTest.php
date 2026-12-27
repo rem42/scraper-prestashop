@@ -26,9 +26,9 @@ class PrestashopGetProductApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopProduct $result */
         $result = $this->executeGetApi(
             'products',
-            1,
             200,
-            'product.json'
+            'product.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopProduct::class, $result);
@@ -97,9 +97,9 @@ class PrestashopGetProductApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopProduct $result */
         $result = $this->executeGetApi(
             'products',
-            1,
             200,
-            'product_multilang.json'
+            'product_multilang.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopProduct::class, $result);
@@ -168,7 +168,6 @@ class PrestashopGetProductApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopProducts $result */
         $result = $this->executeGetApi(
             'products',
-            null,
             200,
             'products.json'
         );

@@ -19,9 +19,9 @@ class PrestashopGetOrderApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrder $result */
         $result = $this->executeGetApi(
             'orders',
-            1,
             200,
-            'order.json'
+            'order.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopOrder::class, $result);
@@ -42,7 +42,6 @@ class PrestashopGetOrderApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrders $result */
         $result = $this->executeGetApi(
             'orders',
-            null,
             200,
             'orders.json'
         );

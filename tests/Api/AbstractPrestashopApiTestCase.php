@@ -40,11 +40,9 @@ abstract class AbstractPrestashopApiTestCase extends TestCase
     }
 
     /**
-     * @param mixed|null $id
-     *
      * @return array<object>|bool|object
      */
-    protected function executeGetApi($resource, $id = null, $statusCode, $fixture)
+    protected function executeGetApi(string $resource, int $statusCode, string $fixture, mixed $id = null)
     {
         $scraperRequest = $this->createStub(PrestashopGetRequest::class);
         $scraperRequest->method('getResource')->willReturn($resource);

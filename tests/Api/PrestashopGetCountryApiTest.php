@@ -18,9 +18,9 @@ class PrestashopGetCountryApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCountry $result */
         $result = $this->executeGetApi(
             'countries',
-            1,
             200,
-            'country.json'
+            'country.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopCountry::class, $result);
@@ -38,9 +38,9 @@ class PrestashopGetCountryApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCountry $result */
         $result = $this->executeGetApi(
             'countries',
-            1,
             200,
-            'country_multilang.json'
+            'country_multilang.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopCountry::class, $result);
@@ -58,7 +58,6 @@ class PrestashopGetCountryApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCountries $result */
         $result = $this->executeGetApi(
             'countries',
-            null,
             200,
             'countries.json'
         );

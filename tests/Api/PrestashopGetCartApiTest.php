@@ -19,9 +19,9 @@ class PrestashopGetCartApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCart $result */
         $result = $this->executeGetApi(
             'carts',
-            1,
             200,
-            'cart.json'
+            'cart.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopCart::class, $result);
@@ -41,7 +41,6 @@ class PrestashopGetCartApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCarts $result */
         $result = $this->executeGetApi(
             'carts',
-            null,
             200,
             'carts.json'
         );

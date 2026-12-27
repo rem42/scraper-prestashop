@@ -23,9 +23,9 @@ class PrestashopStockAvailableApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopStockAvailable $result */
         $result = $this->executeGetApi(
             'stock_availables',
-            1,
             200,
-            'stock_available.json'
+            'stock_available.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopStockAvailable::class, $result);
@@ -39,7 +39,6 @@ class PrestashopStockAvailableApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopStockAvailables $result */
         $result = $this->executeGetApi(
             'stock_availables',
-            null,
             200,
             'stock_availables.json'
         );

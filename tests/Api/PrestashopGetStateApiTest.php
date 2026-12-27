@@ -17,9 +17,9 @@ class PrestashopGetStateApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopState $result */
         $result = $this->executeGetApi(
             'states',
-            1,
             200,
-            'state.json'
+            'state.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopState::class, $result);
@@ -33,7 +33,6 @@ class PrestashopGetStateApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopStates $result */
         $result = $this->executeGetApi(
             'states',
-            null,
             200,
             'states.json'
         );

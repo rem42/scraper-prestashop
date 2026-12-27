@@ -16,9 +16,9 @@ class PrestashopGetAddressApiTest extends AbstractPrestashopApiTestCase
     {
         $result = $this->executeGetApi(
             'addresses',
-            42,
             200,
-            'address.json'
+            'address.json',
+            42
         );
 
         $this->assertInstanceOf(PrestashopAddress::class, $result);
@@ -37,7 +37,6 @@ class PrestashopGetAddressApiTest extends AbstractPrestashopApiTestCase
     {
         $result = $this->executeGetApi(
             'addresses',
-            null,
             200,
             'addresses.json'
         );

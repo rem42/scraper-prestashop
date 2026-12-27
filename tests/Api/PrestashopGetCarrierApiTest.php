@@ -18,9 +18,9 @@ class PrestashopGetCarrierApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCarrier $result */
         $result = $this->executeGetApi(
             'carriers',
-            42,
             200,
-            'carrier.json'
+            'carrier.json',
+            42
         );
 
         $this->assertInstanceOf(PrestashopCarrier::class, $result);
@@ -38,9 +38,9 @@ class PrestashopGetCarrierApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCarrier $result */
         $result = $this->executeGetApi(
             'carriers',
-            42,
             200,
-            'carrier_multilang.json'
+            'carrier_multilang.json',
+            42
         );
 
         $this->assertInstanceOf(PrestashopCarrier::class, $result);
@@ -58,7 +58,6 @@ class PrestashopGetCarrierApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopCarriers $result */
         $result = $this->executeGetApi(
             'carriers',
-            null,
             200,
             'carriers.json'
         );

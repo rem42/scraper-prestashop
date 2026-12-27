@@ -18,9 +18,9 @@ class PrestashopColissimoPickUpPointApiTest extends AbstractPrestashopApiTestCas
         /** @var PrestashopPickupPoint $result */
         $result = $this->executeGetApi(
             'rem42_webservices/colissimo/pickup_points',
-            1,
             200,
-            'colissimo_pickup_point.json'
+            'colissimo_pickup_point.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopPickupPoint::class, $result);
@@ -34,7 +34,6 @@ class PrestashopColissimoPickUpPointApiTest extends AbstractPrestashopApiTestCas
         /** @var PrestashopStockAvailables $result */
         $result = $this->executeGetApi(
             'stock_availables',
-            null,
             200,
             'stock_availables.json'
         );

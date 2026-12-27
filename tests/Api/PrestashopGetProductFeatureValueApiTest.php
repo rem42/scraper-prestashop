@@ -18,9 +18,9 @@ class PrestashopGetProductFeatureValueApiTest extends AbstractPrestashopApiTestC
         /** @var PrestashopProductFeatureValue $result */
         $result = $this->executeGetApi(
             'product_feature_values',
-            1,
             200,
-            'product_feature_value.json'
+            'product_feature_value.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopProductFeatureValue::class, $result);
@@ -37,9 +37,9 @@ class PrestashopGetProductFeatureValueApiTest extends AbstractPrestashopApiTestC
         /** @var PrestashopProductFeatureValue $result */
         $result = $this->executeGetApi(
             'product_feature_values',
-            1,
             200,
-            'product_feature_value_multilang.json'
+            'product_feature_value_multilang.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopProductFeatureValue::class, $result);
@@ -56,7 +56,6 @@ class PrestashopGetProductFeatureValueApiTest extends AbstractPrestashopApiTestC
         /** @var PrestashopProductFeatureValues $result */
         $result = $this->executeGetApi(
             'product_feature_values',
-            null,
             200,
             'product_feature_values.json'
         );

@@ -18,9 +18,9 @@ class PrestashopGetOrderStateApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderState $result */
         $result = $this->executeGetApi(
             'order_states',
-            1,
             200,
-            'order_state.json'
+            'order_state.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopOrderState::class, $result);
@@ -39,9 +39,9 @@ class PrestashopGetOrderStateApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderState $result */
         $result = $this->executeGetApi(
             'order_states',
-            1,
             200,
-            'order_state_multilang.json'
+            'order_state_multilang.json',
+            1
         );
 
         $this->assertInstanceOf(PrestashopOrderState::class, $result);
@@ -60,7 +60,6 @@ class PrestashopGetOrderStateApiTest extends AbstractPrestashopApiTestCase
         /** @var PrestashopOrderStates $result */
         $result = $this->executeGetApi(
             'order_states',
-            null,
             200,
             'order_states.json'
         );
